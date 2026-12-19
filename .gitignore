@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets and generated files
+data/
+captured_*.jpg
+*.joblib
+
+# Editor / OS
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Untouched original copy (v1/ is the cleaned-up version)
+IIS_Project_Group-17_Code/

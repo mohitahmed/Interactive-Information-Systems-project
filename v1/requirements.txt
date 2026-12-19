@@ -1,0 +1,8 @@
+# Use Python 3.10 or 3.11 (py-feat 0.6.x does not support the newest Python releases)
+py-feat==0.6.2
+numpy<2
+opencv-python>=4.8
+xgboost>=2.1
+furhat-remote-api==1.0.2
+google-genai>=1.0
+python-dotenv>=1.0
