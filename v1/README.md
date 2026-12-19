@@ -3,7 +3,7 @@
 A bartender robot built with [Furhat](https://furhat.io) and Gemini that adapts its replies to the customer's mood,
 which it reads from their face through a webcam.
 
-This is the original IIS course project (Group 17), with bug fixes applied afterwards.
+This is the original Interactive Information Systems (IIS) course project (Group 17), with bug fixes applied afterwards.
 See [Changes since the course submission](#changes-since-the-course-submission).
 
 ## How it works
