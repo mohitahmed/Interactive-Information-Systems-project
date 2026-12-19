@@ -1,5 +1,9 @@
 # Use Python 3.10 or 3.11 (py-feat 0.6.x does not support the newest Python releases)
 py-feat==0.6.2
+# py-feat 0.6.2 breaks with newer torchvision (read_video removed) and scipy (simps removed)
+torch==2.5.1
+torchvision==0.20.1
+scipy<1.14
 numpy<2
 opencv-python>=4.8
 xgboost>=2.1
